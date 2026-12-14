@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spice of India — Rodney Bay, St Lucia | Fine Indian Dining</title>
+<meta name="description" content="Spice of India, Baywalk Mall, Rodney Bay, St Lucia. Rated 4.7 on TripAdvisor from 2,251 reviews — the #1 restaurant in Rodney Bay. Authentic Indian cuisine from Chef Adil Sherwani. Reserve a table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1d1712;
+    --ink-soft:#4a4038;
+    --cream:#faf6ef;
+    --cream-2:#f3ecdd;
+    --card:#fffdf8;
+    --saffron:#b4691e;
+    --saffron-dark:#8f5212;
+    --maroon:#6e1f1f;
+    --line:#e5dcc9;
+    --gold:#c9a227;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,'Times New Roman',serif;font-weight:600;line-height:1.15}
+
+  /* Demo notice */
+  .demo-bar{background:var(--ink);color:#f5efe3;font-size:12.5px;letter-spacing:.02em;text-align:center;padding:8px 16px}
+  .demo-bar b{color:#e8c15a}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.97);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1120px;margin:0 auto;padding:14px 20px}
+  .brand{font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700;letter-spacing:.01em;text-decoration:none;color:var(--ink)}
+  .brand span{color:var(--saffron)}
+  .brand small{display:block;font-family:'Inter',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);margin-top:1px}
+  .nav-links{display:flex;align-items:center;gap:26px;font-size:14.5px;font-weight:500}
+  .nav-links a{text-decoration:none;color:var(--ink-soft)}
+  .nav-links a:hover{color:var(--saffron-dark)}
+  .nav-links a.btn{color:#fff}
+  .nav-links a.btn:hover{color:#fff}
+  .btn{display:inline-block;background:var(--maroon);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 24px;border-radius:2px;border:1px solid var(--maroon);cursor:pointer;transition:background .15s ease}
+  .btn:hover{background:#571717}
+  .btn.small{padding:9px 18px;font-size:14px}
+  .btn.ghost{background:transparent;color:var(--maroon)}
+  .btn.ghost:hover{background:var(--maroon);color:#fff}
+  @media(max-width:760px){.nav-links a:not(.btn){display:none}.brand{font-size:19px}}
+
+  /* Hero */
+  .hero{position:relative;background:#221a12;color:#fff}
+  .hero img.hero-img{width:100%;height:560px;object-fit:cover;object-position:center}
+  .hero::after{content:"";position:absolute;inset:0;background:rgba(20,12,6,.55)}
+  .hero-inner{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;max-width:1120px;margin:0 auto;padding:0 20px}
+  .hero-eyebrow{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#e8c15a;margin-bottom:14px}
+  .hero h1{font-size:clamp(38px,6.5vw,64px);max-width:640px;color:#fff}
+  .hero p.lede{font-size:clamp(16px,2.4vw,19px);max-width:560px;margin:16px 0 26px;color:#f3ead9}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .hero .btn{background:var(--saffron);border-color:var(--saffron)}
+  .hero .btn:hover{background:#9a5a17}
+  .hero .btn.ghost{border-color:#f3ead9;color:#fff;background:rgba(0,0,0,.25)}
+  .hero .btn.ghost:hover{background:#f3ead9;color:var(--ink)}
+  .hero-proof{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.35)}
+  .hero-proof div{font-size:13.5px;color:#efe6d2}
+  .hero-proof strong{display:block;font-family:'Playfair Display',Georgia,serif;font-size:24px;color:#fff;line-height:1.1}
+  @media(max-width:640px){.hero img.hero-img{height:480px}.hero-proof{gap:18px}}
+
+  /* Awards — prominent proof strip */
+  .awards{background:var(--maroon);color:#fdf8ee}
+  .awards .wrap{padding:56px 20px}
+  .awards .kicker{font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#e8c15a}
+  .awards h2{font-size:clamp(26px,4vw,36px);margin:12px 0 8px;color:#fff}
+  .awards .sub{max-width:720px;color:#f0e2c8;font-size:16px}
+  .award-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+  .award{background:#7d2a2a;border:1px solid rgba(232,193,90,.45);padding:24px 22px;border-radius:3px}
+  .award .num{font-family:'Playfair Display',Georgia,serif;font-size:15px;color:#e8c15a;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+  .award p{font-size:16.5px;line-height:1.5;color:#fdf6e7}
+  .award p em{font-family:'Playfair Display',Georgia,serif;font-style:italic}
+  .award .src{margin-top:12px;font-size:12.5px;color:#dcc9a8}
+  @media(max-width:760px){.award-grid{grid-template-columns:1fr}}
+  .rating-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .rating-chip{border:1px solid rgba(232,193,90,.55);border-radius:3px;padding:12px 18px;font-size:14.5px}
+  .rating-chip strong{font-family:'Playfair Display',Georgia,serif;font-size:19px;color:#fff;margin-right:6px}
+
+  /* Sections */
+  section{padding:72px 0}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--saffron)}
+  section h2{font-size:clamp(28px,4.4vw,40px);margin:12px 0 10px}
+  .section-sub{max-width:680px;color:var(--ink-soft);font-size:16.5px}
+  .section-head{margin-bottom:36px}
+
+  /* Dishes */
+  .dish-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .dish{background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+  .dish .img-wrap{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e9e0cd}
+  .dish .img-wrap img{width:100%;height:100%;object-fit:cover}
+  .dish .img-wrap img.portrait{object-position:center 30%}
+  .sample-tag{position:absolute;left:10px;bottom:10px;background:rgba(29,23,18,.85);color:#f5efe3;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 8px;border-radius:2px}
+  .dish-body{padding:20px 20px 22px}
+  .dish-body h3{font-size:21px;margin-bottom:4px}
+  .dish-body .cat{font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--saffron);margin-bottom:8px}
+  .dish-body p{font-size:14.5px;color:var(--ink-soft)}
+  .dish-body .price{margin-top:12px;font-weight:700;font-size:15px;color:var(--maroon)}
+  @media(max-width:900px){.dish-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.dish-grid{grid-template-columns:1fr}}
+  .photo-note{margin-top:22px;font-size:13.5px;color:var(--ink-soft);border-left:3px solid var(--gold);padding-left:12px;max-width:720px}
+
+  /* Reservation */
+  .reserve{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .reserve-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+  @media(max-width:860px){.reserve-grid{grid-template-columns:1fr;gap:32px}}
+  .steps{margin-top:28px}
+  .step{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+  .step:last-child{border-bottom:1px solid var(--line)}
+  .step .n{flex:0 0 40px;height:40px;border:1.5px solid var(--maroon);color:var(--maroon);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',Georgia,serif;font-size:18px;font-weight:700}
+  .step h3{font-size:19px;margin-bottom:3px}
+  .step p{font-size:14.5px;color:var(--ink-soft)}
+  .form-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:28px}
+  .form-card h3{font-size:23px;margin-bottom:4px}
+  .form-card .fine{font-size:13px;color:var(--ink-soft);margin-bottom:20px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:13px;font-weight:600;margin-bottom:5px}
+  .field input,.field select,.field textarea{width:100%;font:inherit;font-size:15px;padding:11px 12px;border:1px solid #cfc4ab;border-radius:3px;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--saffron);outline-offset:1px;border-color:var(--saffron)}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:480px){.field-row{grid-template-columns:1fr}}
+  .form-card .btn{width:100%;text-align:center;padding:14px}
+  .confirm{display:none;margin-top:18px;background:#f0ead6;border:1px solid var(--gold);border-radius:3px;padding:18px}
+  .confirm.show{display:block}
+  .confirm h4{font-family:'Playfair Display',Georgia,serif;font-size:19px;margin-bottom:6px;color:var(--maroon)}
+  .confirm p{font-size:14.5px;color:var(--ink-soft)}
+  .or-call{margin-top:16px;font-size:14.5px;text-align:center;color:var(--ink-soft)}
+  .or-call a{color:var(--maroon);font-weight:700;text-decoration:none}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:28px}}
+  .about-grid p{color:var(--ink-soft);font-size:16.5px;margin-bottom:16px}
+  .about-grid p strong{color:var(--ink)}
+  .about-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:28px}
+  .about-card h3{font-size:22px;margin-bottom:14px}
+  .about-card ul{list-style:none}
+  .about-card li{padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+  .about-card li:first-child{border-top:none}
+  .about-card li strong{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--saffron);margin-bottom:2px}
+
+  /* Visit */
+  .visit{background:var(--ink);color:#f3ead9}
+  .visit h2{color:#fff}
+  .visit .kicker{color:#e8c15a}
+  .visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+  @media(max-width:860px){.visit-grid{grid-template-columns:1fr;gap:32px}}
+  .contact-block{font-size:16.5px;line-height:1.9}
+  .contact-block a{color:#e8c15a;text-decoration:none}
+  .contact-block a:hover{text-decoration:underline}
+  .contact-block .label{font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#cbbf9a}
+  .hours-table{width:100%;border-collapse:collapse;font-size:15.5px}
+  .hours-table td{padding:11px 0;border-top:1px solid rgba(255,255,255,.16)}
+  .hours-table tr:first-child td{border-top:none}
+  .hours-table td:last-child{text-align:right;color:#e8c15a;font-weight:600}
+  .visit .btn{background:var(--saffron);border-color:var(--saffron);margin-top:24px}
+  .visit .btn:hover{background:#9a5a17}
+
+  /* Footer */
+  footer{background:#171009;color:#b9ac93;font-size:13.5px}
+  footer .wrap{padding:36px 20px}
+  .foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer a{color:#e8c15a;text-decoration:none}
+  footer .brand{color:#f5efe3}
+  .foot-note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;line-height:1.7}
+  @media(max-width:640px){.foot-grid div[style*="text-align:right"]{text-align:left}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">DEMO CONCEPT — prepared by <b>Obsidian</b> for Spice of India. This page shows how a direct online reservation flow could look. No booking is made here.</div>
+
+<header>
+  <nav class="nav">
+    <a class="brand" href="#top">Spice <span>of</span> India<small>Rodney Bay &middot; St Lucia</small></a>
+    <div class="nav-links">
+      <a href="#dishes">Signature Dishes</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit Us</a>
+      <a class="btn small" href="#reserve">Reserve a Table</a>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-img" src="images/hero-thali.jpg" alt="Indian thali with naan, curries and rice">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Baywalk Mall &middot; Rodney Bay &middot; St Lucia</div>
+    <h1>The taste of India, in the heart of Rodney Bay.</h1>
+    <p class="lede">Over 20 years of authentic Indian cooking, fired in a traditional tandoor and served in an open display kitchen — by Chef Adil Sherwani and his team.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="#reserve">Reserve a Table</a>
+      <a class="btn ghost" href="tel:+17584584243">Call (758) 458 4243</a>
+    </div>
+    <div class="hero-proof">
+      <div><strong>4.7 / 5</strong>TripAdvisor rating</div>
+      <div><strong>2,251</strong>TripAdvisor reviews</div>
+      <div><strong>#1</strong>Restaurant in Rodney Bay</div>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS — Chef Adil's own words, from his email signature -->
+<section class="awards" style="padding:0">
+  <div class="wrap">
+    <div class="kicker">In Chef Adil&rsquo;s own words</div>
+    <h2>One of the Caribbean&rsquo;s most awarded tables.</h2>
+    <p class="sub">The honours below are quoted from Chef Adil Sherwani&rsquo;s own record of the restaurant — not from a review site, and not written by us.</p>
+    <div class="award-grid">
+      <div class="award">
+        <div class="num">TripAdvisor</div>
+        <p>&ldquo;We are the <em>NUMBER ONE and NUMBER THREE</em> restaurants in St Lucia on TripAdvisor.&rdquo;</p>
+        <div class="src">— Chef Adil Sherwani, Spice of India</div>
+      </div>
+      <div class="award">
+        <div class="num">Travellers&rsquo; Choice Awards</div>
+        <p>&ldquo;Top 10 Fine Dining Restaurant in the Caribbean <em>two years in a row</em> — 2014 and 2015.&rdquo;</p>
+        <div class="src">— Travellers&rsquo; Choice Awards 2014 &amp; 2015</div>
+      </div>
+      <div class="award">
+        <div class="num">Chamber of Commerce</div>
+        <p>&ldquo;<em>Service Excellence</em> and <em>Entrepreneur of the Year</em> Awards winner, Business Awards 2015.&rdquo;</p>
+        <div class="src">— Chamber of Commerce Business Awards 2015</div>
+      </div>
+    </div>
+    <div class="rating-row">
+      <div class="rating-chip"><strong>4.7</strong> out of 5 on TripAdvisor</div>
+      <div class="rating-chip"><strong>2,251</strong> traveller reviews</div>
+      <div class="rating-chip"><strong>#1</strong> restaurant in Rodney Bay</div>
+      <div class="rating-chip"><strong>Top 10</strong> Fine Dining in the Caribbean</div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE DISHES -->
+<section id="dishes">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">From the menu</div>
+      <h2>Signature dishes</h2>
+      <p class="section-sub">The dishes guests come back for — every one of them on the restaurant&rsquo;s real menu. Descriptions are taken from the menu itself.</p>
+    </div>
+    <div class="dish-grid">
+      <article class="dish">
+        <div class="img-wrap"><img src="images/butter-chicken.jpg" alt="Butter chicken in a creamy sauce" class="portrait"><span class="sample-tag">Sample photo</span></div>
+        <div class="dish-body">
+          <div class="cat">Main Course &middot; Chicken</div>
+          <h3>Butter Chicken</h3>
+          <p>Succulent tandoori-baked chicken pieces, simmered in a fresh creamy mild sauce with a touch of butter &amp; fenugreek.</p>
+        </div>
+      </article>
+      <article class="dish">
+        <div class="img-wrap"><img src="images/tandoori.jpg" alt="Tandoori chicken on a platter"><span class="sample-tag">Sample photo</span></div>
+        <div class="dish-body">
+          <div class="cat">From the Tandoor</div>
+          <h3>Tandoori Chicken</h3>
+          <p>Succulent chicken marinated in yoghurt and traditional tandoori spices, char-grilled in the tandoor.</p>
+        </div>
+      </article>
+      <article class="dish">
+        <div class="img-wrap"><img src="images/biryani.jpg" alt="Lamb biryani with saffron rice"><span class="sample-tag">Sample photo</span></div>
+        <div class="dish-body">
+          <div class="cat">Biryani Specialties</div>
+          <h3>Lamb Biryani</h3>
+          <p>Flavourful basmati long-grain rice with succulent lamb pieces, cooked together with fresh mint, cilantro and fried onions — finished with almonds, cashew nuts &amp; saffron.</p>
+        </div>
+      </article>
+      <article class="dish">
+        <div class="img-wrap"><img src="images/samosa.jpg" alt="Samosas with chutneys"><span class="sample-tag">Sample photo</span></div>
+        <div class="dish-body">
+          <div class="cat">Entr&eacute;es</div>
+          <h3>Samosa Chaat</h3>
+          <p>Potato samosas served with a hot &amp; tangy sauce, prepared with yoghurt &amp; chaat masala — a popular Indian street snack.</p>
+        </div>
+      </article>
+      <article class="dish">
+        <div class="img-wrap"><img src="images/naan.jpg" alt="Fresh naan bread"><span class="sample-tag">Sample photo</span></div>
+        <div class="dish-body">
+          <div class="cat">Chef&rsquo;s Tasting Lunch &middot; Daily Changing</div>
+          <h3>Chef&rsquo;s Tasting Lunch</h3>
+          <p>Two meats, two vegetables, rice, bread and dessert — the menu changes every day, served family-style. Dine-in, takeaway or delivery.</p>
+          <div class="price">EC$58 &middot; 10% service charge for dine-in</div>
+        </div>
+      </article>
+      <article class="dish">
+        <div class="img-wrap"><img src="images/gulab-jamun.jpg" alt="Gulab jamun in syrup"><span class="sample-tag">Sample photo</span></div>
+        <div class="dish-body">
+          <div class="cat">Dessert</div>
+          <h3>Gulab Jamun</h3>
+          <p>Fried doughnut balls soaked in cardamom syrup — the classic sweet finish to an Indian meal.</p>
+        </div>
+      </article>
+    </div>
+    <p class="photo-note">Photos on this demo page are sample food photography, used to show the design. They are not the restaurant&rsquo;s own dishes or photos — those would be swapped in for the live site.</p>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="reserve" id="reserve">
+  <div class="wrap">
+    <div class="reserve-grid">
+      <div>
+        <div class="kicker">Book direct</div>
+        <h2>Reserve a table in under a minute.</h2>
+        <p class="section-sub">No third-party site, no phone queue. Pick a time, leave your details, and the restaurant confirms your table.</p>
+        <div class="steps">
+          <div class="step">
+            <div class="n">1</div>
+            <div><h3>Pick your date &amp; time</h3><p>Lunch from 12 noon, dinner from 6 PM. Choose the slot that suits your evening.</p></div>
+          </div>
+          <div class="step">
+            <div class="n">2</div>
+            <div><h3>Leave your details</h3><p>Name, phone and party size — plus any occasion or seating request.</p></div>
+          </div>
+          <div class="step">
+            <div class="n">3</div>
+            <div><h3>Get your confirmation</h3><p>The restaurant confirms your table directly. Walk in, sit down, enjoy.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="form-card">
+        <h3>Request a reservation</h3>
+        <p class="fine">Demo form — this does not send a booking. On the live site, requests would go straight to the restaurant.</p>
+        <form id="resForm">
+          <div class="field-row">
+            <div class="field">
+              <label for="r-date">Date</label>
+              <input type="date" id="r-date" required>
+            </div>
+            <div class="field">
+              <label for="r-time">Time</label>
+              <select id="r-time" required>
+                <option value="" selected>Choose a time</option>
+                <optgroup label="Lunch">
+                  <option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option>
+                  <option>1:30 PM</option><option>2:00 PM</option><option>2:30 PM</option><option>3:00 PM</option>
+                </optgroup>
+                <optgroup label="Dinner">
+                  <option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option>
+                  <option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option>
+                </optgroup>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="r-party">Party size</label>
+              <select id="r-party" required>
+                <option value="" selected>How many guests?</option>
+                <option>1 guest</option><option>2 guests</option><option>3 guests</option>
+                <option>4 guests</option><option>5 guests</option><option>6 guests</option>
+                <option>7 guests</option><option>8+ guests</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="r-name">Your name</label>
+              <input type="text" id="r-name" placeholder="Full name" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="r-phone">Phone</label>
+            <input type="tel" id="r-phone" placeholder="+1 (758) ..." required>
+          </div>
+          <div class="field">
+            <label for="r-notes">Occasion or seating request (optional)</label>
+            <textarea id="r-notes" rows="2" placeholder="Birthday, anniversary, window seat, wheelchair access..."></textarea>
+          </div>
+          <button class="btn" type="submit">Request Reservation</button>
+        </form>
+        <div class="confirm" id="resConfirm" role="status">
+          <h4>Request received — demo only</h4>
+          <p id="resConfirmText">Thank you. In the live version, this request would go straight to Spice of India for confirmation.</p>
+          <p style="margin-top:8px">To book for real today, call <a href="tel:+17584584243" style="color:var(--maroon);font-weight:700">(758) 458 4243</a>.</p>
+        </div>
+        <p class="or-call">Prefer to call? <a href="tel:+17584584243">(758) 458 4243</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <div class="kicker">About the restaurant</div>
+        <h2>Twenty years of Indian cooking, in the Caribbean.</h2>
+        <p><strong>Spice of India</strong> is a sophisticated Indian restaurant situated in the heart of Rodney Bay. With over 20 years in the industry, Chef Adil has travelled across the Atlantic Ocean creating scintillating dishes to satisfy the palates of eager patrons throughout the Caribbean.</p>
+        <p>Along with his sous chef, Chef Adil celebrates his love of cooking by bringing a modern flair to the ancient, traditional Indian tandoor technique of cooking to St. Lucia. Diners can enjoy watching the chefs in action in the open display kitchen — or gain personal lessons from the chef himself.</p>
+        <p>Great emphasis is placed on delivering what diners look for: exceptional service, great tasting authentic regional food, and healthy, fresh ingredients. Spice levels are yours to choose — mild, moderate or spicy — because good Indian food is not simply hot and greasy.</p>
+      </div>
+      <div class="about-card">
+        <h3>At a glance</h3>
+        <ul>
+          <li><strong>Owners</strong>Adil &amp; Nady Sherwani</li>
+          <li><strong>Head Chef</strong>Chef Adil Sherwani</li>
+          <li><strong>Cuisine</strong>Authentic regional Indian — tandoor, curries, biryanis, breads</li>
+          <li><strong>Kitchen</strong>Open display kitchen — watch the chefs at work</li>
+          <li><strong>Lunch</strong>Daily-changing menu, served family-style</li>
+          <li><strong>Setting</strong>Baywalk Mall, Rodney Bay</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit" style="padding:72px 0">
+  <div class="wrap">
+    <div class="visit-grid">
+      <div>
+        <div class="kicker">Visit &amp; contact</div>
+        <h2>Find us in Rodney Bay.</h2>
+        <div class="contact-block" style="margin-top:20px">
+          <div><strong>Spice of India</strong></div>
+          <div>Baywalk Mall, Rodney Bay, Saint Lucia</div>
+          <div>P.O. Box RB 2621</div>
+          <div style="margin-top:12px">Tel: <a href="tel:+17584584243">(758) 458 4243</a></div>
+          <div>Cell: <a href="tel:+17587160820">(758) 716 0820</a></div>
+          <div>Email: <a href="mailto:admin@spiceofindiastlucia.com">admin@spiceofindiastlucia.com</a></div>
+          <div>Web: <a href="https://www.spiceofindiastlucia.com" target="_blank" rel="noopener">www.spiceofindiastlucia.com</a></div>
+        </div>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Spice+of+India+Baywalk+Mall+Rodney+Bay+St+Lucia" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+      <div>
+        <div class="kicker">Opening hours</div>
+        <table class="hours-table" style="margin-top:16px">
+          <tr><td>Monday</td><td>Dinner 6:00 – 10:00 PM</td></tr>
+          <tr><td>Tuesday – Sunday</td><td>Lunch 12:00 – 4:00 PM</td></tr>
+          <tr><td>Tuesday – Sunday</td><td>Dinner 6:00 – 10:00 PM</td></tr>
+        </table>
+        <p style="margin-top:18px;font-size:14.5px;color:#d8cbb2">Monday lunch is closed. Dinner is served every evening from 6 PM.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" style="font-size:20px">Spice <span>of</span> India</a>
+        <div style="margin-top:6px">Baywalk Mall, Rodney Bay, Saint Lucia</div>
+      </div>
+      <div style="text-align:right">
+        <div>Tel <a href="tel:+17584584243">(758) 458 4243</a> &middot; Cell <a href="tel:+17587160820">(758) 716 0820</a></div>
+        <div style="margin-top:6px"><a href="mailto:admin@spiceofindiastlucia.com">admin@spiceofindiastlucia.com</a></div>
+        <div style="margin-top:6px"><a href="https://www.spiceofindiastlucia.com" target="_blank" rel="noopener">www.spiceofindiastlucia.com</a></div>
+      </div>
+    </div>
+    <p class="foot-note">Demo concept prepared by Obsidian for Spice of India. Restaurant facts, hours, dishes and awards on this page come from the restaurant&rsquo;s own website, menu and Chef Adil Sherwani&rsquo;s own record. Food photos are sample photography for design purposes only — not the restaurant&rsquo;s own photos. The reservation form is a visual demo; it does not make a booking. For the real restaurant, visit <a href="https://www.spiceofindiastlucia.com" target="_blank" rel="noopener">www.spiceofindiastlucia.com</a> or call (758) 458 4243.</p>
+  </div>
+</footer>
+
+<script>
+  // Demo-only reservation: show a confirmation, never send anything.
+  document.getElementById('resForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('r-name').value.trim();
+    var date = document.getElementById('r-date').value;
+    var time = document.getElementById('r-time').value;
+    var party = document.getElementById('r-party').value;
+    var d = date ? new Date(date + 'T12:00:00') : null;
+    var dateStr = d ? d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) : '';
+    document.getElementById('resConfirmText').textContent =
+      'Thank you' + (name ? ', ' + name : '') + '. Your demo request' +
+      (dateStr ? ' for ' + dateStr : '') + (time ? ' at ' + time : '') +
+      (party ? ' (' + party + ')' : '') +
+      ' has been noted on this page only — nothing was sent. In the live version, this request would go straight to Spice of India for confirmation.';
+    document.getElementById('resConfirm').classList.add('show');
+    document.getElementById('resConfirm').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+  // Don't allow past dates
+  var today = new Date(); var iso = today.toISOString().split('T')[0];
+  document.getElementById('r-date').setAttribute('min', iso);
+</script>
+</body>
+</html>
